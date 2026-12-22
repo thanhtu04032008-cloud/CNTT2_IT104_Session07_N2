@@ -27,7 +27,9 @@ h1 {
   margin-left: auto ;
   border-width: 1px 1px 1px 6px;
   border-radius: 10px;
-  width: 320px;
+  border: 1px solid #d8cfc4;
+  border-left: 6px solid #b4532a;
+  width: 20rem;
   background-color: #ffffff;
 }
 
